@@ -7,3 +7,7 @@ Created this repository to demonstrate how to link git with github repository fo
   JS,
   React,
   SpringBoot
+
+
+  # How to use this repository
+    Clone this repository install the required software sn ....
